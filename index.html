@@ -28,15 +28,89 @@
         </section>
         <section id="servicios">
             <h2>Nuestros servicios</h2>
+            <label for="buscador">Buscar servicio</label>
+            <input type="search" id="buscador" placeholder="Ejemplo: cuadros">
+            <div class="tarjetas">
+                <article class="tarjeta">
+                    <h3>Instalación</h3>
+                    <p>Instalaciones eléctricas nuevas en viviendas, locales y naves.</p>
+                </article>
+                <article class="tarjeta">
+                    <h3>Mantenimiento</h3>
+                    <p>Revisiones periódicas y reparación de averías.</p>
+                </article>
+                <article class="tarjeta">
+                    <h3>Diseño</h3>
+                    <p>Proyectos y esquemas eléctricos a medida.</p>
+                </article>
+                <article class="tarjeta">
+                    <h3>Cuadros</h3>
+                    <p>Montaje y renovación de cuadros eléctricos.</p>
+                </article>
+                <article class="tarjeta">
+                    <h3>Boletines</h3>
+                    <p>Certificados de instalación para dar de alta la luz.</p>
+                </article>
+                <article class="tarjeta">
+                    <h3>Baja y media tensión</h3>
+                    <p>Instalaciones de baja y media tensión para comunidades y empresas.</p>
+                </article>
+            </div>
         </section>
         <section id="tarifas">
             <h2>Tarifas</h2>
+            <table>
+                <caption>Tarifas Sanvertrueno 2026</caption>
+                <thead>
+                    <tr>
+                        <th>Servicio</th>
+                        <th>Precio</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Visita y diagnóstico</td>
+                        <td>40 €</td>
+                    </tr>
+                    <tr>
+                        <td>Hora de trabajo</td>
+                        <td>35 €</td>
+                    </tr>
+                    <tr>
+                        <td>Boletín eléctrico</td>
+                        <td>desde 120 €</td>
+                    </tr>
+                    <tr>
+                        <td>Cambio de cuadro eléctrico</td>
+                        <td>desde 350 €</td>
+                    </tr>
+                </tbody>
+            </table>
         </section>
         <section id="tiempo">
             <h2>El tiempo en Barcelona</h2>
         </section>
         <section id="contacto">
             <h2>Pide tu presupuesto</h2>
+            <form action="#" method="post">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" required minlength="2">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono" pattern="[0-9]{9}" placeholder="9 números">
+                <label for="servicio">Servicio</label>
+                <select id="servicio" name="servicio" required>
+                    <option value="">Elige un Servicio</option>
+                    <option value="instalacion">Instalación</option>
+                    <option value="mantenimiento">Mantenimiento</option>
+                    <option value="diseno">Diseño</option>
+                    <option value="cuadros">Cuadros</option>
+                    <option value="boletines">Boletines</option>
+                    <option value="tension">Baja y media tensión</option>
+                </select>
+                <button type="submit">Enviar</button>
+            </form>
         </section>
     </main>
     <footer>
