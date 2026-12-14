@@ -1,0 +1,54 @@
+/* ===== 1. VARIABLES ===== */
+:root {
+    --color-primario: #FBC02D;
+    --color-secundario: #8BC34A;
+    --color-texto: #212121;
+    --color-fondo: #FAFAFA;
+    --fuente-titulos: "Montserrat", sans-serif;
+    --fuente-texto: "Open Sans", sans-serif;
+    --espacio-s: 0.5rem;
+    --espacio-m: 1rem;
+    --espacio-l: 2rem;
+    --sombra: 0 2px 8px rgba(0, 0, 0, 0.15);
+    --radio: 8px;
+}
+
+/* ===== 2. RESET ===== */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== 3. GENERAL ===== */
+body {
+    font-family: var(--fuente-texto);
+    color: var(--color-texto);
+    background-color: var(--color-fondo);
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--fuente-titulos);
+}
+
+h1 {
+    font-size: 2rem;
+}
+
+h2 {
+    font-size: 1.5rem;
+}
+
+h3 {
+    font-size: 1.125rem;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
