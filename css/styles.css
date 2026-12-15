@@ -149,3 +149,87 @@ th {
 .tarjeta:hover {
     transform: translateY(-4px);
 }
+
+/* ===== 7. FORMULARIO =====
+   Para qué sirve: campos uno debajo de otro, cajas de 48 px, foco verde, validación roja o verde y botón.
+   Si quiero cambiar: color del foco → outline · color de error → border-color · color del botón → background-color de button
+*/
+form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espacio-s);
+}
+
+form input,
+form select {
+    min-height: 48px;
+    padding: var(--espacio-s);
+    border: 1px solid var(--color-texto);
+    border-radius: var(--radio);
+    font-size: 1rem;
+}
+
+form input:focus,
+form select:focus {
+    outline: 3px solid var(--color-secundario);
+}
+
+form input:user-invalid,
+form select:user-invalid {
+    border-color: #D32F2F;
+}
+
+form input:user-valid,
+form select:user-valid {
+    border-color: var(--color-secundario);
+}
+
+button {
+    min-height: 48px;
+    padding: 0 var(--espacio-l);
+    background-color: var(--color-primario);
+    color: var(--color-texto);
+    border: none;
+    border-radius: var(--radio);
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: var(--color-secundario);
+}
+
+/* ===== 8. FOOTER =====
+   Para qué sirve: la franja oscura de abajo con el contacto y el copyright.
+   Si quiero cambiar: color de fondo → background-color · color de los enlaces → color de footer a
+*/
+footer {
+    padding: var(--espacio-l) var(--espacio-m);
+    background-color: var(--color-texto);
+    color: var(--color-fondo);
+    text-align: center;
+}
+
+footer a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    color: var(--color-primario);
+}
+
+/* ===== 9. ESCRITORIO (MEDIA QUERY) =====
+   Para qué sirve: a partir de 768 px (tablet y ordenador), el menú va en línea y las tarjetas en 3 columnas.
+   Si quiero cambiar: a partir de qué ancho → 768px · número de columnas → repeat(3, 1fr)
+*/
+@media (min-width: 768px) {
+    nav {
+        width: auto;
+        margin-left: auto;
+    }
+
+    .tarjetas {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
