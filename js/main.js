@@ -12,3 +12,14 @@ buscador.addEventListener('input', () => {
         tarjeta.hidden = !contenido.includes(texto);
     });
 });
+
+// ===== 2. DESPLEGABLE DEL MENÚ =====
+// Para qué sirve: en el móvil, el botón Menú abre y cierra el menú.
+// Si quiero cambiar: qué se abre → #menu · qué lo abre → #boton-menu
+
+const botonMenu = document.querySelector('#boton-menu');
+const menu = document.querySelector('#menu');
+
+botonMenu.addEventListener('click', () => {
+    menu.classList.toggle('abierto');
+});
