@@ -250,3 +250,25 @@ footer a {
         grid-template-columns: repeat(3, 1fr);
     }
 }
+
+/* ===== 10. MODO OSCURO =====
+   Para qué sirve: el botón 🌙 y los colores oscuros cuando el body tiene la clase oscuro.
+   Si quiero cambiar: color del fondo oscuro → background-color de body.oscuro · tarjetas → body.oscuro .tarjeta
+*/
+.boton-oscuro {
+    padding: 0 var(--espacio-m);
+    background-color: var(--color-texto);
+}
+
+body.oscuro {
+    background-color: #121212;
+    color: #FAFAFA;
+}
+
+body.oscuro .tarjeta {
+    background-color: #1E1E1E;
+}
+
+body.oscuro header {
+    color: var(--color-texto);
+}

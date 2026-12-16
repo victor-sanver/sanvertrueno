@@ -23,3 +23,13 @@ const menu = document.querySelector('#menu');
 botonMenu.addEventListener('click', () => {
     menu.classList.toggle('abierto');
 });
+
+// ===== 3. MODO OSCURO =====
+// Para qué sirve: el botón 🌙 cambia la página entre colores claros y oscuros.
+// Si quiero cambiar: qué botón → #boton-oscuro · qué clase → 'oscuro' (colores en el CSS, sección 10)
+
+const botonOscuro = document.querySelector('#boton-oscuro');
+
+botonOscuro.addEventListener('click', () => {
+    document.body.classList.toggle('oscuro');
+});
