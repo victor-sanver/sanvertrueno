@@ -33,3 +33,26 @@ const botonOscuro = document.querySelector('#boton-oscuro');
 botonOscuro.addEventListener('click', () => {
     document.body.classList.toggle('oscuro');
 });
+
+// ===== 4. API DEL TIEMPO =====
+// Para qué sirve: pide a Open-Meteo la temperatura y el viento de Barcelona y los muestra; si falla, avisa.
+// Si quiero cambiar: la ciudad → latitude y longitude · los datos → current=...
+
+const tiempoEstado = document.querySelector('#tiempo-estado');
+
+async function cargarTiempo() {
+    try {
+        const respuesta = await fetch('https://api.open-meteo.com/v1/forecast?latitude=41.39&longitude=2.17&current=temperature_2m,wind_speed_10m');
+        if (!respuesta.ok) {
+            throw new Error('Error del servidor');
+        }
+        const datos = await respuesta.json();
+        const temperatura = datos.current.temperature_2m;
+        const viento = datos.current.wind_speed_10m;
+        tiempoEstado.textContent = 'Ahora en Barcelona: ' + temperatura + ' °C y viento de ' + viento + ' km/h.';
+    } catch (error) {
+        tiempoEstado.textContent = 'No se ha podido cargar el tiempo. Inténtalo más tarde.';
+    }
+}
+
+cargarTiempo();
