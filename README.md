@@ -34,6 +34,26 @@ Web de mi empresa de electricidad, hecha para el Endterm de Lenguajes de Marcas 
 |---|---|
 | ![Captura móvil](assets/captura-mobile.png) | ![Captura escritorio](assets/captura-desktop.png) |
 
+## Funcionamiento: comportamientos interactivos
+
+**1. Filtro de búsqueda en tiempo real.** Al escribir en «Buscar servicio», solo se ven las tarjetas que contienen ese texto. En la captura, al escribir «cuadro» solo queda la tarjeta Cuadros.
+
+![Filtro de búsqueda](assets/captura-filtro.png)
+
+**2. Menú desplegable en el móvil.** En pantallas pequeñas el menú se esconde y aparece el botón «Menú», que lo abre y lo cierra.
+
+![Menú desplegable abierto](assets/captura-menu.png)
+
+**3. Modo oscuro.** El botón de la luna cambia la página a colores oscuros, y otra pulsación la devuelve al modo claro.
+
+![Modo oscuro](assets/captura-oscuro.png)
+
+**4. Validación del formulario.** El navegador no deja enviar el formulario si falta un dato o está mal escrito. En la captura falta elegir el servicio.
+
+![Validación del formulario](assets/captura-formulario.png)
+
+**5. El tiempo en Barcelona (API).** La web pide a Open-Meteo la temperatura y el viento actuales y los muestra en la sección «El tiempo en Barcelona» (se ve en la captura de escritorio). Mientras carga sale «Cargando el tiempo...» y, si falla, un mensaje de error.
+
 ## Estructura del proyecto
 
 ```
@@ -46,6 +66,10 @@ Web de mi empresa de electricidad, hecha para el Endterm de Lenguajes de Marcas 
 /assets/boceto-desktop.jpg
 /assets/captura-mobile.png
 /assets/captura-desktop.png
+/assets/captura-filtro.png
+/assets/captura-menu.png
+/assets/captura-oscuro.png
+/assets/captura-formulario.png
 ```
 
 ## Qué incluye
